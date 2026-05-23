@@ -1,0 +1,7 @@
+{
+    "app_name": "E-Dubber",
+    "version": "0.1.0",
+    "debug": true,
+    "gemini_api_key": "",
+    "deepinfra_api_key": ""
+}

@@ -1,0 +1,33 @@
+[project]
+name = "e-dubber"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.13.0",
+    "demucs>=4.0.1",
+    "edge-tts>=7.2.8",
+    "google-genai>=2.4.0",
+    "httpx>=0.28.1",
+    "pyinstaller>=6.20.0",
+    "pyside6>=6.11.1",
+    "pyside6-fluent-widgets>=1.11.2",
+    "qtawesome>=1.4.2",
+    "sentencepiece>=0.2.1",
+    "soundfile>=0.13.1",
+    "torch==2.5.1",
+    "torchaudio==2.5.1",
+    "torchvision==0.20.1",
+    "yt-dlp>=2026.3.17",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchaudio = { index = "pytorch-cpu" }
+torchvision = { index = "pytorch-cpu" }
